@@ -602,6 +602,170 @@
 }
 
 /* ========================================
+   CONTEXTO ACADÉMICO
+======================================== */
+
+.sctm-contexto {
+  background:
+    radial-gradient(
+      ellipse at 90% 20%,
+      rgba(37, 104, 202, 0.12),
+      transparent 48%
+    ),
+    var(--sctm-fondo-secundario);
+}
+
+.sctm-contexto-cabecera {
+  max-width: 790px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.sctm-contexto-cabecera h2 {
+  margin-top: 18px;
+  margin-bottom: 17px;
+}
+
+.sctm-contexto-cabecera > p {
+  max-width: 720px;
+  margin: 0 auto;
+  font-size: 0.96rem;
+  line-height: 1.9;
+}
+
+.sctm-contexto-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.sctm-contexto-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 26px;
+  border: 1px solid var(--sctm-borde);
+  border-radius: 14px;
+  background: linear-gradient(
+    150deg,
+    rgba(22, 34, 53, 0.94),
+    rgba(14, 23, 37, 0.95)
+  );
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.sctm-contexto-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(83, 151, 255, 0.45);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.17);
+}
+
+.sctm-contexto-icono {
+  display: grid;
+  width: 49px;
+  height: 49px;
+  margin-bottom: 22px;
+  place-items: center;
+  border: 1px solid rgba(57, 132, 255, 0.2);
+  border-radius: 12px;
+  background: rgba(57, 132, 255, 0.12);
+  color: var(--sctm-azul-claro);
+}
+
+.sctm-contexto-card > span {
+  margin-bottom: 10px;
+  color: var(--sctm-azul-claro);
+  font-size: 0.71rem;
+  font-weight: 850;
+  letter-spacing: 0.11em;
+}
+
+.sctm-contexto-card h3 {
+  margin-bottom: 13px;
+  font-size: 1.08rem;
+  font-weight: 800;
+  line-height: 1.45;
+}
+
+.sctm-contexto-card > p {
+  margin-bottom: 0;
+  font-size: 0.86rem;
+  line-height: 1.9;
+}
+
+.sctm-contexto-card-destacado {
+  border-color: rgba(83, 151, 255, 0.35);
+  background:
+    radial-gradient(
+      circle at 100% 0%,
+      rgba(57, 132, 255, 0.13),
+      transparent 55%
+    ),
+    linear-gradient(150deg, #142641, #101b2c);
+}
+
+.sctm-contexto-rol {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  padding: 10px 11px;
+  border: 1px solid rgba(57, 132, 255, 0.2);
+  border-radius: 8px;
+  background: rgba(57, 132, 255, 0.09);
+  color: #a8d0ff;
+  font-size: 0.76rem;
+  font-weight: 750;
+}
+
+.sctm-contexto-rol svg {
+  flex-shrink: 0;
+  color: var(--sctm-azul-claro);
+}
+
+.sctm-contexto-aclaracion {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-top: 22px;
+  padding: 21px;
+  border: 1px solid rgba(143, 174, 220, 0.15);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.sctm-contexto-aclaracion-icono {
+  display: grid;
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 10px;
+  background: rgba(57, 132, 255, 0.12);
+  color: var(--sctm-azul-claro);
+}
+
+.sctm-contexto-aclaracion > div:last-child {
+  min-width: 0;
+}
+
+.sctm-contexto-aclaracion strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--sctm-texto);
+  font-size: 0.9rem;
+}
+
+.sctm-contexto-aclaracion p {
+  margin-bottom: 0;
+  font-size: 0.84rem;
+  line-height: 1.85;
+}
+
+/* ========================================
    DESCRIPCIÓN DEL PROYECTO
 ======================================== */
 
@@ -1396,6 +1560,14 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .sctm-contexto-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sctm-contexto-card-destacado {
+    grid-column: 1 / -1;
+  }
+
   .sctm-flotante-progreso {
     right: -7px;
   }
@@ -1562,6 +1734,31 @@
     text-align: left;
   }
 
+  /* CONTEXTO ACADÉMICO */
+
+  .sctm-contexto-cabecera {
+    margin-bottom: 30px;
+    text-align: left;
+  }
+
+  .sctm-contexto-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .sctm-contexto-card-destacado {
+    grid-column: auto;
+  }
+
+  .sctm-contexto-card {
+    padding: 22px;
+  }
+
+  .sctm-contexto-aclaracion {
+    padding: 16px;
+    gap: 11px;
+  }
+
   /* ACCESO DEMOSTRATIVO EN MÓVIL */
 
   .sctm-acceso-demo {
@@ -1721,6 +1918,21 @@
 
   .sctm-descarga-aclaracion {
     font-size: 0.72rem;
+  }
+
+  /* CONTEXTO ACADÉMICO EN PANTALLAS PEQUEÑAS */
+
+  .sctm-contexto-card {
+    padding: 19px;
+  }
+
+  .sctm-contexto-aclaracion-icono {
+    width: 36px;
+    height: 36px;
+  }
+
+  .sctm-contexto-aclaracion p {
+    font-size: 0.78rem;
   }
 
   /* ACCESO DEMOSTRATIVO EN PANTALLAS PEQUEÑAS */

@@ -20,6 +20,8 @@ import {
   Trophy,
   UserRound,
   ChartNoAxesColumnIncreasing,
+  Building2,
+  BriefcaseBusiness,
 } from "lucide-react";
 
 import { Link } from "react-router-dom";
@@ -173,14 +175,15 @@ export default function SCTM() {
           <div className="sctm-hero-grid">
 
             <div className="sctm-hero-texto">
+
               <div className="sctm-etiquetas">
                 <span className="sctm-etiqueta">
                   <CheckCircle2 size={15} />
-                  Aplicación desarrollada
+                  Prototipo funcional
                 </span>
 
                 <span className="sctm-etiqueta-secundaria">
-                  Aplicación móvil
+                  Proyecto académico ficticio
                 </span>
               </div>
 
@@ -197,10 +200,11 @@ export default function SCTM() {
               </h2>
 
               <p className="sctm-resumen">
-                Una aplicación móvil orientada a la práctica
-                contable, tributaria y de auditoría preventiva,
-                mediante ejercicios organizados en módulos,
-                evaluaciones y seguimiento del progreso.
+                Aplicación móvil propuesta en el marco de un
+                proyecto de investigación académica, orientada
+                a la práctica contable, tributaria y de auditoría
+                preventiva. Desarrollada como solución tecnológica
+                demostrativa para una empresa ficticia.
               </p>
 
               <div className="sctm-hero-acciones">
@@ -266,7 +270,9 @@ export default function SCTM() {
                     Tipo de proyecto
                   </span>
 
-                  <strong>Aplicación móvil Android</strong>
+                  <strong>
+                    Prototipo móvil Android académico
+                  </strong>
                 </div>
 
                 <div>
@@ -279,6 +285,7 @@ export default function SCTM() {
                   </strong>
                 </div>
               </div>
+
             </div>
 
             <div className="sctm-hero-visual">
@@ -323,6 +330,116 @@ export default function SCTM() {
       </section>
 
       {/* =====================================
+          CONTEXTO ACADÉMICO Y PARTICIPACIÓN
+      ====================================== */}
+
+      <section className="sctm-seccion sctm-contexto">
+        <div className="sctm-contenedor">
+
+          <div className="sctm-contexto-cabecera">
+            <span className="sctm-numero-seccion">
+              01 / CONTEXTO ACADÉMICO
+            </span>
+
+            <h2>
+              Una propuesta académica convertida en
+              <span> solución tecnológica.</span>
+            </h2>
+
+            <p>
+              SCTM forma parte de un proyecto de investigación
+              académica desarrollado por estudiantes del VI
+              ciclo de la carrera de Contabilidad del I.E.S.
+              República Federal de Alemania, en Chiclayo.
+            </p>
+          </div>
+
+          <div className="sctm-contexto-grid">
+
+            <article className="sctm-contexto-card">
+              <div className="sctm-contexto-icono">
+                <GraduationCap size={25} />
+              </div>
+
+              <span>01 / ORIGEN</span>
+
+              <h3>Proyecto de investigación</h3>
+
+              <p>
+                La iniciativa surge como parte de una actividad
+                académica en la que se plantea la creación de
+                una empresa ficticia y una solución digital
+                relacionada con el ámbito contable y tributario.
+              </p>
+            </article>
+
+            <article className="sctm-contexto-card">
+              <div className="sctm-contexto-icono">
+                <Building2 size={25} />
+              </div>
+
+              <span>02 / INSTITUCIÓN</span>
+
+              <h3>
+                I.E.S. República Federal de Alemania
+              </h3>
+
+              <p>
+                Institución educativa de educación superior
+                vinculada al desarrollo de esta iniciativa
+                académica en la ciudad de Chiclayo, Lambayeque.
+              </p>
+            </article>
+
+            <article className="sctm-contexto-card sctm-contexto-card-destacado">
+              <div className="sctm-contexto-icono">
+                <BriefcaseBusiness size={25} />
+              </div>
+
+              <span>03 / MI PARTICIPACIÓN</span>
+
+              <h3>Asesor tecnológico</h3>
+
+              <p>
+                En esta iniciativa asumo el rol de asesor
+                tecnológico, brindando orientación y apoyo
+                en el planteamiento y desarrollo de la
+                aplicación móvil, aportando conocimientos
+                técnicos para convertir la propuesta
+                académica en un prototipo funcional.
+              </p>
+
+              <div className="sctm-contexto-rol">
+                <CheckCircle2 size={16} />
+                Participación como asesor tecnológico
+              </div>
+            </article>
+
+          </div>
+
+          <div className="sctm-contexto-aclaracion">
+            <div className="sctm-contexto-aclaracion-icono">
+              <Lightbulb size={21} />
+            </div>
+
+            <div>
+              <strong>Sobre la naturaleza del proyecto</strong>
+
+              <p>
+                La empresa y la aplicación SCTM son ficticias
+                y forman parte de una propuesta académica
+                de investigación. La aplicación se presenta
+                como un prototipo funcional demostrativo,
+                desarrollado para representar la solución
+                tecnológica planteada.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      {/* =====================================
           DESCRIPCIÓN DEL PROYECTO
       ====================================== */}
 
@@ -330,9 +447,10 @@ export default function SCTM() {
         <div className="sctm-contenedor">
 
           <div className="sctm-descripcion-grid">
+
             <div className="sctm-titulo-seccion">
               <span className="sctm-numero-seccion">
-                01 / SOBRE EL PROYECTO
+                02 / SOBRE EL PROYECTO
               </span>
 
               <h2>
@@ -343,28 +461,35 @@ export default function SCTM() {
 
             <div className="sctm-descripcion-texto">
               <p>
-                SCTM es una aplicación móvil desarrollada para
-                presentar actividades prácticas relacionadas
-                con el ámbito contable, tributario y de auditoría
-                preventiva. Su estructura organiza el aprendizaje
-                en diferentes módulos que permiten desarrollar
-                ejercicios y revisar los resultados obtenidos.
+                SCTM es una aplicación móvil concebida como
+                parte de una propuesta académica de investigación
+                de estudiantes del sexto ciclo de Contabilidad
+                del I.E.S. República Federal de Alemania,
+                en Chiclayo. El proyecto contempla la creación
+                de una empresa ficticia y el desarrollo de
+                una solución tecnológica orientada al ámbito
+                contable y tributario.
               </p>
 
               <p>
-                La aplicación integra casos contables y tributarios,
-                escenarios de auditoría, retroalimentación de
-                respuestas y un panel de resultados que permite
-                consultar el progreso alcanzado.
+                Mi participación en esta iniciativa corresponde
+                al rol de asesor tecnológico, aportando
+                orientación y conocimientos técnicos para
+                el planteamiento y desarrollo de la aplicación.
+                La solución integra casos contables y tributarios,
+                escenarios de auditoría, retroalimentación
+                y un panel de resultados.
               </p>
 
               <p>
-                Además, incorpora almacenamiento local para
-                conservar la información de los usuarios y sus
-                resultados, permitiendo retomar el avance dentro
-                de la aplicación.
+                El resultado es un prototipo funcional para
+                dispositivos Android, que permite representar
+                la propuesta tecnológica mediante módulos
+                interactivos, almacenamiento local y
+                seguimiento del progreso del usuario.
               </p>
             </div>
+
           </div>
 
           <div className="sctm-cifras">
@@ -421,7 +546,7 @@ export default function SCTM() {
 
           <div className="sctm-cabecera-seccion">
             <span className="sctm-numero-seccion">
-              02 / ESTRUCTURA DE LA APLICACIÓN
+              03 / ESTRUCTURA DE LA APLICACIÓN
             </span>
 
             <h2>
@@ -480,7 +605,7 @@ export default function SCTM() {
 
             <div className="sctm-funcionamiento-texto">
               <span className="sctm-numero-seccion">
-                03 / EXPERIENCIA DE APRENDIZAJE
+                04 / EXPERIENCIA DE APRENDIZAJE
               </span>
 
               <h2>
@@ -608,7 +733,7 @@ export default function SCTM() {
 
           <div className="sctm-cabecera-seccion">
             <span className="sctm-numero-seccion">
-              04 / CARACTERÍSTICAS PRINCIPALES
+              05 / CARACTERÍSTICAS PRINCIPALES
             </span>
 
             <h2>
@@ -664,7 +789,7 @@ export default function SCTM() {
 
             <div className="sctm-resultados-texto">
               <span className="sctm-numero-seccion">
-                05 / SEGUIMIENTO DEL DESEMPEÑO
+                06 / SEGUIMIENTO DEL DESEMPEÑO
               </span>
 
               <h2>
@@ -786,7 +911,7 @@ export default function SCTM() {
 
             <div>
               <span className="sctm-numero-seccion">
-                06 / DESARROLLO
+                07 / DESARROLLO
               </span>
 
               <h2>
@@ -839,7 +964,7 @@ export default function SCTM() {
             </div>
 
             <span className="sctm-numero-seccion">
-              APLICACIÓN DISPONIBLE PARA ANDROID
+              PROTOTIPO FUNCIONAL DISPONIBLE PARA ANDROID
             </span>
 
             <h2>
