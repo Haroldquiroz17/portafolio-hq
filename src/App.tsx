@@ -33,6 +33,9 @@ import RelojDeSombras from "./pages/RelojDeSombras";
 // World Technology System
 import WTS from "./pages/WTS";
 
+// Simulador Contable y Tributario Móvil
+import SCTM from "./pages/SCTM";
+
 import "./App.css";
 
 function ContenidoRutas() {
@@ -105,6 +108,12 @@ function ContenidoRutas() {
         <Route
           path="/proyectos/wts"
           element={<WTS />}
+        />
+
+        {/* Simulador Contable y Tributario Móvil */}
+        <Route
+          path="/proyectos/sctm"
+          element={<SCTM />}
         />
 
         <Route path="/sobre-mi" element={<SobreMi />} />

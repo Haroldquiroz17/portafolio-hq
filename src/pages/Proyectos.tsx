@@ -145,6 +145,24 @@ const proyectos: Proyecto[] = [
     detalle: "Detalle de ZooMundo",
   },
   {
+    id: "sctm",
+    nombre: "SCTM",
+    subtitulo: "Simulador Contable y Tributario Móvil",
+    descripcion:
+      "Aplicación móvil educativa que permite practicar conocimientos contables y tributarios mediante casos prácticos y escenarios de auditoría preventiva. Incluye módulos de evaluación, retroalimentación y un panel de resultados con puntos, progreso y rendimiento.",
+    categoria: "Aplicaciones móviles",
+    imagen: "/images/proyectos/sctm.png",
+    tecnologias: [
+      "React Native",
+      "Expo",
+      "TypeScript",
+      "AsyncStorage",
+      "Android APK",
+    ],
+    tipo: "Aplicación",
+    detalle: "Detalle del Simulador Contable y Tributario Móvil",
+  },
+  {
     id: "rapia-aventuras",
     nombre: "Rapia Aventuras",
     subtitulo: "Aventura de entregas en 2D",
@@ -532,7 +550,8 @@ export default function Proyectos() {
                           src={proyecto.imagen}
                           alt={`Portada de ${proyecto.nombre}`}
                           className={`proyecto-imagen ${
-                            proyecto.id === "zoomundo"
+                            proyecto.id === "zoomundo" ||
+                            proyecto.id === "sctm"
                               ? "proyecto-imagen-vertical"
                               : ""
                           }`}
